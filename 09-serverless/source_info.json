@@ -1,0 +1,44 @@
+{
+  "official_repository": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+  "official_commit": "7225657574f1c53da9bbc8de7d3ab2197d404c1d",
+  "retrieved_on": "2026-12-07",
+  "source_directory": "cohorts/2026/homework/09-serverless",
+  "official_files": [
+    {
+      "path": "requirements.txt",
+      "git_blob_sha": "4d0cb4f1b748183b475d2c8cf86c5141c2ebedf5",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/7225657574f1c53da9bbc8de7d3ab2197d404c1d/cohorts/2026/homework/09-serverless/requirements.txt"
+    },
+    {
+      "path": "requirements-lambda.txt",
+      "git_blob_sha": "4d0cb4f1b748183b475d2c8cf86c5141c2ebedf5",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/7225657574f1c53da9bbc8de7d3ab2197d404c1d/cohorts/2026/homework/09-serverless/requirements-lambda.txt"
+    },
+    {
+      "path": "Dockerfile",
+      "git_blob_sha": "8f62a3c3db847268ca1fd91b7370cc29ad682e2f",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/7225657574f1c53da9bbc8de7d3ab2197d404c1d/cohorts/2026/homework/09-serverless/Dockerfile"
+    },
+    {
+      "path": "lambda_function.py",
+      "git_blob_sha": "35c0e69f7208a9912780bf2e1e8c6347302e193f",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/7225657574f1c53da9bbc8de7d3ab2197d404c1d/cohorts/2026/homework/09-serverless/lambda_function.py"
+    },
+    {
+      "path": "asset_manifest.json",
+      "git_blob_sha": "10b46108173cf0126620615cf1003396a9c08612",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/7225657574f1c53da9bbc8de7d3ab2197d404c1d/cohorts/2026/homework/09-serverless/asset_manifest.json"
+    },
+    {
+      "path": "smoke_test.py",
+      "git_blob_sha": "af86315a58da80817ad74f094ae1076f62a72cea",
+      "url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/7225657574f1c53da9bbc8de7d3ab2197d404c1d/cohorts/2026/homework/09-serverless/smoke_test.py"
+    }
+  ],
+  "helper_files": [
+    "prepare.py",
+    "solve.py",
+    "invoke.py"
+  ],
+  "notes": "Helper scripts and the Spanish guide were prepared for Carlos. Official files are retained unchanged. Run solve.py and invoke.py to produce your own evidence. The supplied reference run is local Python, not Docker."
+}

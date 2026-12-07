@@ -1,0 +1,11 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.ipynb
+*.zip
+*.part
+sample.jpeg
+local_results.json
+container_response.json
+answers_hw09_2026.json

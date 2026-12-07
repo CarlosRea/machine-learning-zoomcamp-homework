@@ -1,0 +1,79 @@
+{
+  "executed_at_utc": "2026-12-07T12:58:54.410400+00:00",
+  "scope": "local Python inference and handler; Docker not tested by this script",
+  "python": "3.13.17",
+  "platform": "Linux-6.8.0-1070-azure-x86_64-with-glibc2.39",
+  "versions": {
+    "numpy": "2.3.3",
+    "onnxruntime": "1.23.2",
+    "Pillow": "11.3.0"
+  },
+  "assets": {
+    "hair_classifier_v1.onnx": {
+      "sha256": "2b1adcb51745b73609ac7efebf3b6199483a931ed6dfe35ab925978f4357c2d8",
+      "bytes": 10337
+    },
+    "hair_classifier_v1.onnx.data": {
+      "sha256": "6ba88582d6098a535f918d9a56ad23800f919ad7bd5aad67e5b2bb3e289e5a7e",
+      "bytes": 80355328
+    },
+    "sample.jpeg": {
+      "sha256": "6b3ae4003b5b6d54b51ee4d5fc5f183126bb1be0bf7066e5a846785fdcbfd2f5",
+      "bytes": 398272
+    }
+  },
+  "image_size": [
+    1024,
+    1024
+  ],
+  "tensor_shape": [
+    1,
+    3,
+    200,
+    200
+  ],
+  "tensor_dtype": "float32",
+  "inputs": [
+    {
+      "name": "input",
+      "shape": [
+        "s77",
+        3,
+        200,
+        200
+      ],
+      "type": "tensor(float)"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "output",
+      "shape": [
+        "s77",
+        1
+      ],
+      "type": "tensor(float)"
+    }
+  ],
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "q3_raw": -1.0561692714691162,
+  "q4_raw": 0.7276966571807861,
+  "local_handler_responses": {
+    "direct_event": {
+      "statusCode": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": "{\"straight_probability\": 0.727697, \"straight\": true}"
+    },
+    "api_gateway_event": {
+      "statusCode": 200,
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": "{\"straight_probability\": 0.727697, \"straight\": true}"
+    }
+  }
+}

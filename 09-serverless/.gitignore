@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.onnx
+*.onnx.data
+sample.jpeg
+*.part
+.ipynb_checkpoints/

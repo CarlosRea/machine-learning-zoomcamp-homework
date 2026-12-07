@@ -1,0 +1,9 @@
+{
+  "q1": "output",
+  "q2": "200x200",
+  "q3": -1.056,
+  "q4": 0.728,
+  "q5": "public.ecr.aws/lambda/python:3.13",
+  "q6": 0.728,
+  "q7_reflection": "I learned how to package a deep learning model using ONNX Runtime and Docker and test it in an AWS Lambda-compatible environment without deploying cloud resources. I also verified the importance of consistent image preprocessing by comparing local inference with containerized inference and obtaining the same prediction."
+}
