@@ -1,0 +1,27 @@
+{
+  "course": "ML Zoomcamp 2026",
+  "homework": 10,
+  "q1": "0.770",
+  "q2": "UTC: 2026-12-14T12:21:40Z\nEnvironment: GitHub Codespaces\nHost architecture: x86_64\nDocker client: 29.8.0-1; server: 29.8.0-1\nkind version 0.33.0\nClient Version: v1.37.0\nKustomize Version: v5.8.1",
+  "q3": "Pod",
+  "q4": "ClusterIP",
+  "q5": "kind load docker-image",
+  "q6": 9696,
+  "q7": "app: subscription",
+  "q8": 3,
+  "q9_reflection_draft": "A practical takeaway is that I can test an ML deployment inside GitHub Codespaces using kind, without creating a managed Kubernetes cluster. Deployments manage the application Pods, while a ClusterIP Service provides a stable endpoint selected by labels. I can validate the API through port-forwarding and keep resource requests and autoscaling limits in version-controlled YAML files.",
+  "validation": {
+    "checked_at_utc": "2026-12-14T12:26:27.924073+00:00",
+    "docker_probability": 0.769799,
+    "kubernetes_probability": 0.769799,
+    "absolute_difference": 0.0,
+    "docker_and_kind_checked": true,
+    "environment": {
+      "environment": "github-codespaces",
+      "codespaces_detected": true,
+      "architecture": "x86_64"
+    },
+    "environment_detection_note": "Codespaces detection uses CODESPACES=true; account quota and billing are not queried.",
+    "hpa_scaling_observed": false
+  }
+}

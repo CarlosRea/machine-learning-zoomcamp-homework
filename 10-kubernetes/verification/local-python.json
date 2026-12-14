@@ -1,0 +1,32 @@
+{
+  "verified_at_utc": "2026-12-14T11:34:11.842100+00:00",
+  "execution": "Local Python process serving HTTP with uvicorn; not Docker, kind or GitHub Codespaces.",
+  "architecture": "x86_64",
+  "python": "3.11.15",
+  "dependencies": {
+    "fastapi": "0.119.1",
+    "numpy": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.17.1",
+    "uvicorn": "0.38.0",
+    "pydantic": "2.13.5"
+  },
+  "lock_file": "app/uv.lock",
+  "installation": "uv sync --locked --no-dev",
+  "official_q6_test_passed": true,
+  "check_api_passed": true,
+  "sample_matches_official_client": true,
+  "health": {
+    "status": "ok",
+    "model_sha256": "1646bbdcd38d4f044da6b630c5b332c93a314245a8c21929011c42de51f629f1",
+    "feature_defaults_sha256": "1694f842b908fac9f53c0cc19be6d91f934befc63af23cc32fefafde69acd0cd"
+  },
+  "prediction": {
+    "conversion_probability": 0.769799,
+    "conversion": true
+  },
+  "q1_rounded_to_three_decimals": "0.770",
+  "docker_execution_verified": false,
+  "kubernetes_execution_verified": false,
+  "codespaces_execution_verified": false
+}

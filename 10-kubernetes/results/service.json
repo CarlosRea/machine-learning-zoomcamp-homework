@@ -1,0 +1,40 @@
+{
+    "apiVersion": "v1",
+    "kind": "Service",
+    "metadata": {
+        "annotations": {
+            "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Service\",\"metadata\":{\"annotations\":{},\"name\":\"subscription\",\"namespace\":\"default\"},\"spec\":{\"ports\":[{\"port\":80,\"targetPort\":9696}],\"selector\":{\"app\":\"subscription\"},\"type\":\"ClusterIP\"}}\n"
+        },
+        "creationTimestamp": "2026-12-14T12:26:13Z",
+        "name": "subscription",
+        "namespace": "default",
+        "resourceVersion": "571",
+        "uid": "a33c68e3-42c3-48f7-9649-0600ff501d46"
+    },
+    "spec": {
+        "clusterIP": "10.96.152.110",
+        "clusterIPs": [
+            "10.96.152.110"
+        ],
+        "internalTrafficPolicy": "Cluster",
+        "ipFamilies": [
+            "IPv4"
+        ],
+        "ipFamilyPolicy": "SingleStack",
+        "ports": [
+            {
+                "port": 80,
+                "protocol": "TCP",
+                "targetPort": 9696
+            }
+        ],
+        "selector": {
+            "app": "subscription"
+        },
+        "sessionAffinity": "None",
+        "type": "ClusterIP"
+    },
+    "status": {
+        "loadBalancer": {}
+    }
+}

@@ -1,0 +1,11 @@
+.state/
+.tools/
+.venv/
+app/.venv/
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key
+results/*.log
+!app/pipeline.bin

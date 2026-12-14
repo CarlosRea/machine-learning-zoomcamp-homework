@@ -1,0 +1,96 @@
+{
+  "course": "ML Zoomcamp 2026",
+  "review_date": "2026-12-14",
+  "upstream_repository": "https://github.com/DataTalksClub/machine-learning-zoomcamp",
+  "upstream_ref": "f5c2dce89d462d8086fc42798d51a042fb7f3c65",
+  "user_repository": "https://github.com/CarlosRea/machine-learning-zoomcamp-homework",
+  "user_main_observed": "7e413dd4dca4cc174967dad058c628270f40e527",
+  "homework_url": "https://datatalks.club/courses/ml-zoomcamp/10-kubernetes/homework",
+  "deadline_utc": "2026-12-14T23:00:00Z",
+  "deadline_europe_madrid": "2026-12-15T00:00:00+01:00",
+  "reference_files": [
+    {
+      "path": "app/predict.py",
+      "sha256": "7ad45a67479717a58b846b5706403868583e501924baaac6999d13b0376596eb",
+      "github_blob_sha": "f5b8d3502fbc13147594fc2785aefe2d14142123",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/predict.py"
+    },
+    {
+      "path": "app/model.py",
+      "sha256": "b59db3ca432a46b3f50959453df6b18fced82442040398504cb58a314091cf7f",
+      "github_blob_sha": "d61616f6993a857d4633e3b968e877729d8b85a7",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/model.py"
+    },
+    {
+      "path": "app/pyproject.toml",
+      "sha256": "43f6ca8023c7e457651b249757196aa3fcdb513350d19dcc902471ba96b33b2e",
+      "github_blob_sha": "627c95898be054469928b871053ab5098bfd5158",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/pyproject.toml"
+    },
+    {
+      "path": "app/q6_test.py",
+      "sha256": "d57182d1122e14527886bc4a23b29cfc9508e2654758975f3f3a5ac72603ae9a",
+      "github_blob_sha": "d3f683bf9012d77a2553d717157d63e8599c617c",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/q6_test.py"
+    },
+    {
+      "path": "app/model_metadata.json",
+      "sha256": "c71a8fe2d9a3e77744f5b924eadf7787efb58c2a734269a85fbbbcef9efba9c7",
+      "github_blob_sha": "ec0c8d5220263647eea805fd171d2bdecc460d24",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/model_metadata.json"
+    },
+    {
+      "path": "app/feature_defaults.json",
+      "sha256": "1694f842b908fac9f53c0cc19be6d91f934befc63af23cc32fefafde69acd0cd",
+      "github_blob_sha": "1ea677bf7fb4e8c3c9ef75b12d5ea18ed1a179cb",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/feature_defaults.json"
+    },
+    {
+      "path": "app/uv.lock",
+      "sha256": "1f75a9f9a7cfb39ae4d7b902e1dba720a1bad7649739ccbd5dd6441b2f614e85",
+      "github_blob_sha": "3bc62539700fbaa7a358a6b098de37344e406686",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/uv.lock"
+    },
+    {
+      "path": "app/.python-version",
+      "sha256": "db82937e1f1830581a9553c7814f5c5fcacb6dfdef8310b43e9a812c887acaf5",
+      "github_blob_sha": "ed7d51a38eca5f70d3e1964fd3e9710dd51de48d",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/.python-version"
+    },
+    {
+      "path": "deployment.yaml",
+      "sha256": "182b92b5a1816280768d7f9c5ef7cb120299fa0aacc3556a184349247ed21d16",
+      "github_blob_sha": "143f1fa4f83908b5f3eed63ff80c3b247bd8cb8b",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/10-kubernetes/deployment.yaml"
+    },
+    {
+      "path": "service.yaml",
+      "sha256": "b1d3634abb131f4ea954bcaa2fed33ed932f9338d2de7c33cebc7055f33fc1be",
+      "github_blob_sha": "6d951ca382cb3d558b7457e4c300909344b9b7e1",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/10-kubernetes/service.yaml"
+    },
+    {
+      "path": "hpa.yaml",
+      "sha256": "b92764280c0d19d273364da1cb11918e117f70e58822c871e9bfc21aa9f68484",
+      "github_blob_sha": "8003f16be466d49a04f3f8fdaa038d6f57a60061",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/10-kubernetes/hpa.yaml"
+    },
+    {
+      "path": "app/pipeline.bin",
+      "sha256": "1646bbdcd38d4f044da6b630c5b332c93a314245a8c21929011c42de51f629f1",
+      "github_blob_sha": "aa3d7a09bac8205abc73704fd28184ef82341fc2",
+      "upstream_url": "https://github.com/DataTalksClub/machine-learning-zoomcamp/blob/f5c2dce89d462d8086fc42798d51a042fb7f3c65/cohorts/2026/homework/05-deployment/pipeline.bin"
+    }
+  ],
+  "local_adaptations": [
+    "Self-contained app/ snapshot identical to the official HW05 files and the existing user repository.",
+    "Dockerfile retains upstream image digests and uv.lock; adds single-thread numerical libraries and disables Python auto-downloads.",
+    "Host port 19696 on localhost; application port remains 9696 and Service port remains 80.",
+    "Separate kubeconfig and named single-node kind cluster.",
+    "Diagnostic scripts and result collection for the actual host.",
+    "Codespaces workflow: record environment detection, preview with the Ports tab and keep forwarded access private.",
+    "Use the existing Codespace Docker daemon; no mandatory devcontainer rebuild or new cloud resource."
+  ],
+  "reference_attribution": "Model, API, dependency lock, sample client and Kubernetes workload manifests: DataTalksClub/machine-learning-zoomcamp.",
+  "target_environment": "GitHub Codespaces (existing Codespace, native architecture detected at runtime)"
+}

@@ -1,0 +1,9 @@
+NAME                                READY   STATUS    RESTARTS   AGE
+pod/subscription-7c9c5d48f4-wgg2g   1/1     Running   0          14s
+
+NAME                   TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)   AGE
+service/kubernetes     ClusterIP   10.96.0.1       <none>        443/TCP   96s
+service/subscription   ClusterIP   10.96.152.110   <none>        80/TCP    14s
+
+NAME                                                   REFERENCE                 TARGETS              MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/subscription-hpa   Deployment/subscription   cpu: <unknown>/20%   1         3         1          1s
